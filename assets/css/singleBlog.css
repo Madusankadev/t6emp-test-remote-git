@@ -1,0 +1,163 @@
+
+.singleBlogSection {
+    color: var(--dark);
+    margin-block: 36px;
+}
+
+.singleBlogSection .blogTitle {
+    font-size: 2.25rem;
+    font-weight: 400;
+    line-height: 1.2;
+}
+
+.blogOwner {
+    display: flex;
+    align-items: flex-start;
+    margin-block: 18px 32px;
+}
+
+.blogOwner > div:nth-child(2) {
+    margin-left: 14px;
+}
+
+.singleBlogSection .owner {
+    font-size: 1rem;
+    display: flex;
+    gap: 4px;
+}
+
+.singleBlogSection .owner span:nth-child(2) {
+    font-weight: 600;
+}
+
+
+.singleBlogSection .date {
+    font-size: .9rem;
+    font-weight: 300;
+    opacity: .6;
+}
+
+.singleBlogSection .blogContent {
+    font-size: 1.5rem;
+    line-height: 2;
+    font-weight: 200;
+    letter-spacing: -4%;
+}
+
+.singleBlogSection .blogContent p {
+    
+}
+
+/* commentRow */
+
+
+/* commentRow */
+
+.commentSection {
+
+}
+
+.commentSection h3 {
+    font-size: 1.4rem;
+    letter-spacing: -5%;
+}
+
+.commentSection .commentCount {
+    background: var(--theam);
+    padding: 5px 20px;
+    border-radius: 30px;
+    color: var(--light);
+    font-size: 1.2rem;
+    margin-left: 10px;
+}
+
+.commentRow {
+    margin-block: 14px;
+    position: relative;   
+    background: var(--light);
+}
+
+.commentSection .commentHead {
+display: flex;
+align-items: center;
+justify-content: space-between;
+}
+
+.commentSection .commentHead div {
+    display: flex;
+    align-items: center;
+    column-gap: 8px;
+}
+
+.commentSection .commentHead img {
+    transform: rotate(90deg);
+}
+
+.commentSection .recentOpt {
+    font-family: var(--mainFont);
+    padding: 8px 0px;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+}
+
+.commentSection .recentOpt:active {
+    border: none;
+    outline: none;
+}
+
+.commentSection .recentOpt option {
+    padding: 8px 25px;
+}
+
+.commentRow .commentProfile {
+    display: flex;
+    align-items: center;
+    column-gap: 12px;
+}
+
+.commentRow .username {
+    font-weight: 500;
+    font-size: 1rem;
+}
+
+.commentRow .time {
+    font-weight: 300;
+    font-size: .8rem;
+    opacity: .8;
+}
+
+.commentRow .comment {
+    font-weight: 400;
+    font-size: 1rem;
+    padding-left: 42px;
+    line-height: 1.5;
+    margin-top: 6px;
+}
+
+.commentRow .commentActions {
+    display: flex;
+    align-items: center;
+    column-gap: 22px;
+    margin-left: 42px;
+    margin-top: 16px;
+}
+
+.commentRow .commentActions div {
+    display: flex;
+    align-items: center;
+    column-gap: 6px;
+    cursor: pointer;
+}
+
+.subComment {
+    margin-left: 42px;
+    margin-top: -24px;
+}
+
+.mainCommentRow {
+    padding-bottom: 34px;
+    border-bottom-left-radius: 16px;
+    border-left: 1px solid var(--dark10);
+    border-bottom: 1px solid var(--dark10);
+}

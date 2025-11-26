@@ -1,0 +1,136 @@
+.signInContent {
+    width: 600px;
+    padding-block: 50px;
+    padding-inline: 22px;
+    background: var(--theam10);
+    position: relative;
+    margin-inline: auto;
+    margin-top: 30%;
+}
+
+.signInContent .title {
+    text-align: center;
+    font-weight: 600;
+}
+
+.signInContent ul {
+    margin-block: 32px;
+}
+
+.signInContent .gooogle {
+    background: url(../icon/google.svg) 22px center no-repeat;
+}
+
+.signInContent .facebook {
+    background: url(../icon/facebook.svg) 22px center no-repeat;
+}
+
+.signInContent .email {
+    background: url(../icon/mail.svg) 22px center no-repeat;
+}
+
+.signInContent .inputBar {
+    border: 1px solid var(--dark10);
+    padding: 12px;
+    font-weight: 400;
+    font-size: 1.2rem;
+    text-align: center;
+    border-radius: 100px;
+    width: calc(100% - 2rem);
+    margin-inline: auto;
+    max-width: 400px;
+    background-size: 24px;
+    margin-bottom: 16px;
+    cursor: pointer;
+    transition: all ease-in-out 300ms;
+}
+
+.signInContent .inputBar:hover {
+    border: 1px solid var(--theam);
+}
+
+.signInContent .optSignin {
+    font-size: 1.2rem;
+    color: var(--dark);
+    text-align: center;
+    margin-top: 6%;
+}
+
+.signInContent .optSignin a {
+    text-decoration: underline;
+}
+
+.signInContent .privacy {
+    font-size: .6rem;
+    text-align: center;
+    font-weight: 300;
+    margin-top: 8px;
+    padding-inline: 10%;
+}
+
+.popupBox .close {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    width: 38px;
+    height: 38px;
+    border-radius: 38px;
+    background: url(../icon/close.svg) no-repeat center, var(--light);
+    background-size: 24px;
+    transition: all ease-in-out 300ms;
+    cursor: pointer;
+}
+
+.popupBox .close:hover {
+    background-color: var(--theam);
+}
+
+/* emailSignUpContent */
+
+.emailSignUpContent {
+    margin-inline: 30px;
+}
+
+.userInputDiv {
+    margin-block: 6px 15px;
+}
+
+.emailSignUpContent label {
+    font-size: 1rem;
+    font-weight: 400;
+    margin-bottom: 6px;
+}
+
+.emailSignUpContent input {
+    width: 100%;
+    background: transparent;
+    border: 1px solid var(--dark10);
+    font-size: 1rem;
+    padding: 8px 22px;
+    font-family: var(--mainFont);
+    border-radius: 50px;
+    transition: all ease-in-out 300ms;
+}
+
+.emailSignUpContent input:focus {
+    outline: none;
+    border: 1px solid var(--theam);
+}
+
+.emailSignUpContent input:invalid {
+    color: var(--red);
+}
+
+.emailSignUpContent .btn {
+    cursor: pointer;
+    margin-inline: auto;
+    border-radius: 50px;
+    border: 1px solid var(--theam);
+    transition: all ease-in-out 300ms;
+}
+
+.emailSignUpContent .btn:hover {
+    background: var(--theam);
+    color: var(--light);
+}
+
